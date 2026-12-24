@@ -1,0 +1,12 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #17251f; overflow: hidden; font-family: Georgia, 'Times New Roman', serif; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center; background: radial-gradient(120% 120% at 50% 30%, #2c4a3a 0%, #17251f 70%); }
+#game { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16)); display: block; touch-action: none; cursor: crosshair; }
+#touch-ui { position: fixed; inset: 0; pointer-events: none; display: none; }
+body.touch #touch-ui { display: block; }
+#stick { position: absolute; left: 26px; bottom: 30px; width: 118px; height: 118px; border-radius: 50%; border: 2px solid rgba(255,244,214,.65); background: rgba(20,34,28,.35); pointer-events: auto; }
+#stick-knob { position: absolute; left: 34px; top: 34px; width: 50px; height: 50px; border-radius: 50%; background: rgba(255,214,120,.9); }
+#touch-ui button { position: absolute; width: 64px; height: 64px; border-radius: 50%; border: 2px solid rgba(255,244,214,.8); background: rgba(122,58,32,.75); color: #fff4d6; font: bold 15px Georgia, serif; pointer-events: auto; }
+#btn-act { right: 28px; bottom: 96px; }
+#btn-run { right: 104px; bottom: 28px; }
+#btn-map { right: 28px; bottom: 178px; width: 56px; height: 56px; }
